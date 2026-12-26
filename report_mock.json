@@ -1,0 +1,18 @@
+{
+    "meta": {
+        "source": "local_mock",
+        "simulated": true
+    },
+    "data": {
+        "type": "file",
+        "attributes": {
+            "md5": "44d88612fea8a8f36de82e1278abb02f",
+            "last_analysis_stats": {
+                "malicious": 8,
+                "suspicious": 1,
+                "harmless": 0,
+                "undetected": 3
+            }
+        }
+    }
+}
